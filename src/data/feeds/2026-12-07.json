@@ -1,0 +1,67 @@
+{
+  "date": "2026-12-07",
+  "season": "2026",
+  "generatedAt": "2026-12-07T20:44:05.892Z",
+  "model": "claude-sonnet-5",
+  "mode": "ai",
+  "keyPresent": true,
+  "diagnostic": null,
+  "meta": "Season to date",
+  "posts": [
+    {
+      "author": {
+        "name": "Championshipsovercoochie",
+        "handle": "mjwithgoldhoops",
+        "avatar": "https://sleepercdn.com/uploads/73dcdaa5a7838b7523d8fda4290ec09d.jpg"
+      },
+      "meta": "Season to date",
+      "kicker": "RECEIPTS DEMANDED, PT. 23",
+      "headline": "Twenty-three editions and counting — mjwithgoldhoops refuses to lose, refuses to cooperate with the African Bald Fraud bit, and the 10-2 record with a league-best 1637.56 points is the longest-running rebuttal in this column's history.",
+      "detail": "A 'middle-tier' pedigree (4 avg finish, 15-13 career) has zero business looking like the best team in Busters Anonymous, yet here we are."
+    },
+    {
+      "author": {
+        "name": "Shake N Bakers",
+        "handle": "triciagloston",
+        "avatar": "https://sleepercdn.com/uploads/61c6e7162cf098c1dbae2faf2cb26ab6.jpg"
+      },
+      "meta": "Season to date",
+      "kicker": "QUIET STORM, PT. 13",
+      "headline": "Shake N Bakers just reclaimed the league's single-highest points total at 1678.26 — triciagloston is outscoring literally everybody, including the 10-2 teams, and still gets no respect.",
+      "detail": "At 9-3 with a rookie-season pedigree of 6-7-1 and a 5 avg finish, she's quietly building a case that this year erases the 'unproven' label for good."
+    },
+    {
+      "author": {
+        "name": "Klint’s Clipboard",
+        "handle": "Tyrique14",
+        "avatar": "https://sleepercdn.com/uploads/d6fcb1ff54af7a784cd39896b40aff5a.jpg"
+      },
+      "meta": "Season to date",
+      "kicker": "CROWN ON MUTE, PT. 78",
+      "headline": "Twenty-two days of burying Thicks and nothing's changed — the reigning champ is still dragging the lightest scoring total of anyone fighting for a playoff spot at 1282.94 points.",
+      "detail": "A title and a 14-14 career record say contender; 7-5 with the league's weakest real points-for says the crown is running on fumes."
+    },
+    {
+      "author": {
+        "name": "talentedtenthh",
+        "handle": "talentedtenthh",
+        "avatar": "https://sleepercdn.com/avatars/thumbs/f903bdd4f4782520bfea9c88929a138e"
+      },
+      "meta": "Season to date",
+      "kicker": "UNTALENTED TENTH, PT. 41",
+      "headline": "Chauncey's talentedtenthh is still the league's basement dweller at 2-10, 1211.18 points — the irony of that team name just keeps writing itself week after week.",
+      "detail": "A 12 avg finish and 4-10 career record confirm this isn't a slump, it's a track record — the untalented tenth lives up to the bit every single Sunday."
+    },
+    {
+      "author": {
+        "name": "Put it in Ra",
+        "handle": "adambarner111",
+        "avatar": "https://sleepercdn.com/uploads/b93bc9fd7bc9dedab3480d82f004e729.jpg"
+      },
+      "meta": "Season to date",
+      "kicker": "THE CRATER FILES CHAPTER 74",
+      "headline": "One Nut Barner's 20-8, 1.5-avg-finish dynasty resume is now completely unrecognizable at 3-9, 1285.8 points — this isn't a rebuild, it's a full demolition with the deed still in his name.",
+      "detail": "Two-time championship-game pedigree meeting a third straight loss reality check — Put it in Ra has become the league's most jarring before-and-after."
+    }
+  ]
+}
