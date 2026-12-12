@@ -1,0 +1,67 @@
+{
+  "date": "2026-12-12",
+  "season": "2026",
+  "generatedAt": "2026-12-12T00:27:02.569Z",
+  "model": "claude-sonnet-5",
+  "mode": "ai",
+  "keyPresent": true,
+  "diagnostic": null,
+  "meta": "Season to date",
+  "posts": [
+    {
+      "author": {
+        "name": "Championshipsovercoochie",
+        "handle": "mjwithgoldhoops",
+        "avatar": "https://sleepercdn.com/uploads/73dcdaa5a7838b7523d8fda4290ec09d.jpg"
+      },
+      "meta": "Season to date",
+      "kicker": "RECEIPTS DEMANDED, PT. 27",
+      "headline": "Twenty-seven editions deep and mjwithgoldhoops has officially buried the African Bald Fraud slander six feet under — 11-2, league-best 1781.52 points, and there is nothing left to argue about.",
+      "detail": "This column has hammered the Bald Fraud bit for nearly a month and the numbers just keep laughing back. At some point the 'middle tier' label needs an asterisk, because this résumé reads like a contender's."
+    },
+    {
+      "author": {
+        "name": "Klint’s Clipboard",
+        "handle": "Tyrique14",
+        "avatar": "https://sleepercdn.com/uploads/d6fcb1ff54af7a784cd39896b40aff5a.jpg"
+      },
+      "meta": "Season to date",
+      "kicker": "CROWN ON MUTE, PT. 82",
+      "headline": "Eighty-two days running and the reigning champ still can't score — Thicks and Klint's Clipboard remain the lightest bag in the playoff hunt at 1368.92 points.",
+      "detail": "A title in year one means nothing if year two is spent limping to 7-6 on fumes. Pedigree says contender, the scoreboard says passenger."
+    },
+    {
+      "author": {
+        "name": "Put it in Ra",
+        "handle": "adambarner111",
+        "avatar": "https://sleepercdn.com/uploads/b93bc9fd7bc9dedab3480d82f004e729.jpg"
+      },
+      "meta": "Season to date",
+      "kicker": "THE CRATER FILES CHAPTER 77",
+      "headline": "One Nut Barner's historic 20-8, 1.5-average-finish dynasty is now officially a smoking crater at 3-10, 1426.52 points.",
+      "detail": "Back-to-back-to-back top-two finishes built a reputation that this 3-10 disaster is actively torching. The GPA jokes write themselves, but this record is the real embarrassment."
+    },
+    {
+      "author": {
+        "name": "talentedtenthh",
+        "handle": "talentedtenthh",
+        "avatar": "https://sleepercdn.com/avatars/thumbs/f903bdd4f4782520bfea9c88929a138e"
+      },
+      "meta": "Season to date",
+      "kicker": "UNTALENTED TENTH, PT. 44",
+      "headline": "Chauncey's talentedtenthh is mathematically chasing the league basement and getting there in style — 2-11, a league-worst 1289.1 points.",
+      "detail": "The 'Talented Tenth' bit was always ironic, but a 12th-place-average-finish floor and the worst scoring output in Busters Anonymous makes it a documentary at this point."
+    },
+    {
+      "author": {
+        "name": "Shake N Bakers",
+        "handle": "triciagloston",
+        "avatar": "https://sleepercdn.com/uploads/61c6e7162cf098c1dbae2faf2cb26ab6.jpg"
+      },
+      "meta": "Season to date",
+      "kicker": "QUIET STORM, PT. 16",
+      "headline": "Shake N Bakers keep piling up points nobody talks about — 9-4, 1752.46, third-best in the league — and triciagloston still can't steal a single headline from the Bald Fraud sagas.",
+      "detail": "No titles, a middling pedigree on paper, yet the scoreboard says this is one of the best teams in the league right now. Respect is earned, apparently just not given here yet."
+    }
+  ]
+}
