@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T03:33:35.384Z",
+  "generatedAt": "2026-12-16T02:55:38.568Z",
   "records": {
     "mostPF": {
       "rosterId": 2,
@@ -22,11 +22,11 @@
       "manager": "briangalvan1",
       "avatar": "https://sleepercdn.com/avatars/thumbs/b319fdf8b7b5b0359d3c78622ba4d70c",
       "division": 2,
-      "wins": 11,
+      "wins": 12,
       "losses": 2,
       "ties": 0,
-      "fpts": 1697.3,
-      "fptsAgainst": 1383.8,
+      "fpts": 1834.18,
+      "fptsAgainst": 1508.18,
       "season": "2026"
     },
     "mostTitles": [
