@@ -1,0 +1,67 @@
+{
+  "date": "2026-12-19",
+  "season": "2026",
+  "generatedAt": "2026-12-19T13:12:59.708Z",
+  "model": "claude-sonnet-5",
+  "mode": "ai",
+  "keyPresent": true,
+  "diagnostic": null,
+  "meta": "Season to date",
+  "posts": [
+    {
+      "author": {
+        "name": "Championshipsovercoochie",
+        "handle": "mjwithgoldhoops",
+        "avatar": "https://sleepercdn.com/uploads/73dcdaa5a7838b7523d8fda4290ec09d.jpg"
+      },
+      "meta": "Season to date",
+      "kicker": "UNDISPUTED, THE FINAL CHAPTER",
+      "headline": "Thirty-two editions deep, mjwithgoldhoops never lost a single news cycle — Championshipsovercoochie wraps the year 11-3 with a league-best 1913.1 points, and the African Bald Fraud bit officially gets a tombstone with my name engraved on it as the author.",
+      "detail": "Best record, best scoring output, zero slippage — this is the most thorough demolition of a nickname I've ever had to write myself out of."
+    },
+    {
+      "author": {
+        "name": "Put it in Ra",
+        "handle": "adambarner111",
+        "avatar": "https://sleepercdn.com/uploads/b93bc9fd7bc9dedab3480d82f004e729.jpg"
+      },
+      "meta": "Season to date",
+      "kicker": "THE CRATER FILES, EULOGY",
+      "headline": "One Nut Barner's 20-8 career record and absurd 1.5 average finish is now officially a ghost story — Put it in Ra closes the book 3-11 with 1546.48 points, the single biggest gap between pedigree and reality in this entire league.",
+      "detail": "A career-best 1.5 avg finish — practically a dynasty resume — torched by a 3-11 season that doesn't belong in the same conversation."
+    },
+    {
+      "author": {
+        "name": "talentedtenthh",
+        "handle": "talentedtenthh",
+        "avatar": "https://sleepercdn.com/avatars/thumbs/f903bdd4f4782520bfea9c88929a138e"
+      },
+      "meta": "Season to date",
+      "kicker": "UNTALENTED TENTH, SEALED SHUT",
+      "headline": "Chauncey's talentedtenthh didn't just finish 2-12, he CEMENTED a career average finish of 12 with mathematical precision — the Untalented Tenth brand is now bulletproof.",
+      "detail": "1395.08 points, a league-worst record, and a career average finish that has never budged off 12 — this is consistency, just the wrong kind."
+    },
+    {
+      "author": {
+        "name": "Klint’s Clipboard",
+        "handle": "Tyrique14",
+        "avatar": "https://sleepercdn.com/uploads/d6fcb1ff54af7a784cd39896b40aff5a.jpg"
+      },
+      "meta": "Season to date",
+      "kicker": "CROWN ON MUTE, STILL RINGING",
+      "headline": "Eighty-seven editions and counting — Tyrique14's ring gets heavier every year this column exists while Klint's Clipboard drags across the line 8-6 with the league's second-lightest bag at 1478.16 points.",
+      "detail": "A title and a 14-14 career record, but this season's scoring output says the crown is running on fumes and nostalgia."
+    },
+    {
+      "author": {
+        "name": "Peacemakers 🙏",
+        "handle": "briangalvan1",
+        "avatar": "https://sleepercdn.com/avatars/thumbs/b319fdf8b7b5b0359d3c78622ba4d70c"
+      },
+      "meta": "Season to date",
+      "kicker": "SILENT ASSASSIN, FINAL DEMAND",
+      "headline": "Bubble Guts finishes the regular season with the league's best record at 12-2 and I am still the lone voice in this column screaming his name — Peacemakers 🙏 earned way more than a footnote in a season full of louder disasters.",
+      "detail": "12-2 is the best record in the entire league, full stop, and a 2-season 536 win-pct resume that deserves actual respect instead of getting buried under everyone else's chaos."
+    }
+  ]
+}
