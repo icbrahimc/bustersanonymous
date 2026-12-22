@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "season": "2026",
-  "generatedAt": "2026-12-21T16:50:28.980Z",
+  "generatedAt": "2026-12-22T14:57:56.889Z",
   "model": "claude-sonnet-5",
   "mode": "ai",
   "keyPresent": true,
@@ -10,25 +10,14 @@
   "posts": [
     {
       "author": {
-        "name": "Championshipsovercoochie",
-        "handle": "mjwithgoldhoops",
-        "avatar": "https://sleepercdn.com/uploads/73dcdaa5a7838b7523d8fda4290ec09d.jpg"
-      },
-      "meta": "Season to date",
-      "kicker": "PLAYOFFS NOW, FRAUD LATER",
-      "headline": "Thirty-three straight editions of African Bald Fraud erosion and mjwithgoldhoops is still standing there with the best record and the most points in the building.",
-      "detail": "Championshipsovercoochie locks the regular season at 11-3 with a league-best 1913.1 points — the slander died somewhere around edition 15, now it's just respect."
-    },
-    {
-      "author": {
         "name": "Peacemakers 🙏",
         "handle": "briangalvan1",
         "avatar": "https://sleepercdn.com/avatars/thumbs/b319fdf8b7b5b0359d3c78622ba4d70c"
       },
       "meta": "Season to date",
-      "kicker": "THE PARADE I DEMANDED",
-      "headline": "Bubble Guts earned his flowers all week in this column and now the postseason is here to make it official — Peacemakers finished 12-2, the best record in the league, no asterisks.",
-      "detail": "briangalvan1's squad outscored almost everyone at 1834.18 points, and a career pedigree that was just 'middle' (4 avg finish, 15-13) is about to get rewritten in real time."
+      "kicker": "PARADE'S OVER, PLAY BALL",
+      "headline": "We spent two weeks demanding flowers for Bubble Guts and now Peacemakers finally get to prove the 12-2 record means something in the games that actually count.",
+      "detail": "Briangalvan1's crew posted the league's best record at 12-2 and now carries a 2-2 career playoff split in this column's eyes until they win when it matters — talk is cheap, Peacemakers, go cash it."
     },
     {
       "author": {
@@ -37,9 +26,9 @@
         "avatar": "https://sleepercdn.com/uploads/d6fcb1ff54af7a784cd39896b40aff5a.jpg"
       },
       "meta": "Season to date",
-      "kicker": "CROWN ON LIFE SUPPORT, ROUND TWO",
-      "headline": "Eighty-nine editions of burying Thicks and now the ring-holder has to go WIN playoff games with the league's second-lightest point total to shut this column up.",
-      "detail": "Tyrique14's Klint's Clipboard snuck into the postseason at 8-6 with just 1478.16 points — one title and a 14-14 career record means the pressure is all on him now, not me."
+      "kicker": "THE RING THAT WON'T STOP BLEEDING",
+      "headline": "Eighty-nine editions of roasting Thicks and the receipts just keep piling up — a title-winning roster dragging the league's second-lightest point total into the playoffs is pedigree on fumes.",
+      "detail": "Tyrique14's 1 title and 14-14 career record mean nothing if Klint's Clipboard can't survive a bracket with only 1478.16 points to its name — the crown is a rental at this point.get it or lose it.”"
     },
     {
       "author": {
@@ -48,9 +37,9 @@
         "avatar": "https://sleepercdn.com/uploads/b93bc9fd7bc9dedab3480d82f004e729.jpg"
       },
       "meta": "Season to date",
-      "kicker": "THE CRATER FILES, PLAYOFF EPILOGUE",
-      "headline": "One Nut Barner's absurd 20-8 career record and 1.5 average finish officially missed the playoffs entirely — Put it in Ra's season ends at 3-11 as the biggest pedigree-to-reality gap in league history.",
-      "detail": "1546.48 points and a losing record for a guy who's finished no worse than 2nd in his career — this isn't a slump anymore, it's a full rebuild of the résumé."
+      "kicker": "THE CRATER, FINAL RESTING PLACE",
+      "headline": "One Nut Barner's 20-8 career record and 1.5 average finish officially get buried next to a 3-11 tombstone — the single biggest pedigree-to-reality gap this league has ever produced, period.",
+      "detail": "Put it in Ra's 1546.48 points and a missed playoff bracket close out a season that will be cited every time someone brings up 'career record doesn't matter.'"
     },
     {
       "author": {
@@ -59,9 +48,20 @@
         "avatar": "https://sleepercdn.com/avatars/thumbs/f903bdd4f4782520bfea9c88929a138e"
       },
       "meta": "Season to date",
-      "kicker": "UNTALENTED TENTH, THE SEQUEL NOBODY ASKED FOR",
-      "headline": "Chauncey's talentedtenthh didn't just miss the playoffs, he confirmed there's no bottom to find — 2-12 and a league-worst 1395.08 points to match a career average finish of 12 that refuses to move.",
-      "detail": "A 4-10 career record now, and the Untalented Tenth brand isn't a joke anymore, it's a documented historical pattern with receipts every single season."
+      "kicker": "THE UNTALENTED TENTH, CARVED IN STONE",
+      "headline": "Chauncey's talentedtenthh finishes 2-12 with a league-worst 1395.08 points, and a career average finish of 12 that has never moved a single inch in either season it's existed.",
+      "detail": "The irony of the 'Talented Tenth' name was always the point, and talentedtenthh delivered the most consistent bottom-feeding in the building — there is no floor left to find."
+    },
+    {
+      "author": {
+        "name": "Championshipsovercoochie",
+        "handle": "mjwithgoldhoops",
+        "avatar": "https://sleepercdn.com/uploads/73dcdaa5a7838b7523d8fda4290ec09d.jpg"
+      },
+      "meta": "Season to date",
+      "kicker": "UNDISPUTED, NOW PROVE IT IN OCTOBER-STYLE FOOTBALL",
+      "headline": "Thirty-three straight editions of African Bald Fraud erosion got mjwithgoldhoops nowhere — Championshipsovercoochie owns the league's best points total and now just needs the hardware to match.",
+      "detail": "11-3 and 1913.1 points is the best regular season in the building, but a 15-13 career record and zero titles means the Bald Fraud talk doesn't die until there's a ring to shut this column up for good."
     }
   ]
 }
