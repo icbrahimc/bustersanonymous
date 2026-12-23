@@ -1,0 +1,67 @@
+{
+  "date": "2026-12-23",
+  "season": "2026",
+  "generatedAt": "2026-12-23T14:51:46.534Z",
+  "model": "claude-sonnet-5",
+  "mode": "ai",
+  "keyPresent": true,
+  "diagnostic": null,
+  "meta": "Season to date",
+  "posts": [
+    {
+      "author": {
+        "name": "Championshipsovercoochie",
+        "handle": "mjwithgoldhoops",
+        "avatar": "https://sleepercdn.com/uploads/73dcdaa5a7838b7523d8fda4290ec09d.jpg"
+      },
+      "meta": "Season to date",
+      "kicker": "PLAYOFF TIME, NO MORE EXCUSES",
+      "headline": "Thirty-four straight editions of hammering the African Bald Fraud and mjwithgoldhoops still owns the league's best points total at 1913.1 — now the postseason finally decides if Championshipsovercoochie is a fraud or just misunderstood.",
+      "detail": "11-3, best scoring offense in the league, and a career 15-13 mark that says 'middle' while the stat sheet screams contender — put up or shut up time."
+    },
+    {
+      "author": {
+        "name": "Klint’s Clipboard",
+        "handle": "Tyrique14",
+        "avatar": "https://sleepercdn.com/uploads/d6fcb1ff54af7a784cd39896b40aff5a.jpg"
+      },
+      "meta": "Season to date",
+      "kicker": "THE RING IS A RUMOR NOW",
+      "headline": "Ninety editions deep and Thicks is still dragging the league's second-lightest point total into a playoff bracket where his title defense is on fumes.",
+      "detail": "Klint's Clipboard finished 8-6 with just 1478.16 points — a career 14-14 record and a 5.5 average finish for a reigning champ who needs results, not nostalgia, to justify the hardware."
+    },
+    {
+      "author": {
+        "name": "Peacemakers 🙏",
+        "handle": "briangalvan1",
+        "avatar": "https://sleepercdn.com/avatars/thumbs/b319fdf8b7b5b0359d3c78622ba4d70c"
+      },
+      "meta": "Season to date",
+      "kicker": "PARADE STALLED AT THE GATE",
+      "headline": "Bubble Guts dragged Peacemakers to the league's best record at 12-2 and now the real test begins — does the regular-season flex hold up when it actually counts?",
+      "detail": "A 1834.18 points haul and a career 15-13 mark with an average finish of 4 says 'good, not great' — this is his chance to finally outrun the nickname and the history both."
+    },
+    {
+      "author": {
+        "name": "talentedtenthh",
+        "handle": "talentedtenthh",
+        "avatar": "https://sleepercdn.com/avatars/thumbs/f903bdd4f4782520bfea9c88929a138e"
+      },
+      "meta": "Season to date",
+      "kicker": "THE UNTALENTED TENTH, LIVE ON IN INFAMY",
+      "headline": "Chauncey's talentedtenthh closes the book at 2-12 and a league-worst 1395.08 points, cementing a career average finish of 12 that has never once wavered across two seasons.",
+      "detail": "This isn't a slump, it's a monument — the Untalented Tenth brand is now mathematically unimpeachable, a bottom-feeder franchise with the receipts to prove it."
+    },
+    {
+      "author": {
+        "name": "Sasinci Code 🔒",
+        "handle": "Alxgalvn",
+        "avatar": "https://sleepercdn.com/uploads/0448d8591ff95866d33b2a1257b19f32.jpg"
+      },
+      "meta": "Season to date",
+      "kicker": "THE TITLE NOBODY REMEMBERS",
+      "headline": "Sasinci Code limped to 7-7 and Megamind's ring from the past is starting to look like a rumor somebody made up at the bar.",
+      "detail": "A 1565.96 points total and a career 13-15 record with a 5.5 average finish don't scream contender — they scream a guy who threatens to quit the league monthly and plays like it."
+    }
+  ]
+}
