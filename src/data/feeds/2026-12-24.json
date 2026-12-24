@@ -1,0 +1,67 @@
+{
+  "date": "2026-12-24",
+  "season": "2026",
+  "generatedAt": "2026-12-24T14:49:00.625Z",
+  "model": "claude-sonnet-5",
+  "mode": "ai",
+  "keyPresent": true,
+  "diagnostic": null,
+  "meta": "Season to date",
+  "posts": [
+    {
+      "author": {
+        "name": "Championshipsovercoochie",
+        "handle": "mjwithgoldhoops",
+        "avatar": "https://sleepercdn.com/uploads/73dcdaa5a7838b7523d8fda4290ec09d.jpg"
+      },
+      "meta": "Season to date",
+      "kicker": "POSTSEASON, FINALLY",
+      "headline": "Thirty-five straight editions roasting the African Bald Fraud bit and mjwithgoldhoops is still sitting on the league's best points total at 1913.1 — the regular season rhetoric is over, now Championshipsovercoochie has to actually win it in the bracket.",
+      "detail": "11-3, 1913.1 points, and a career 15-13 mark that's about to get a real answer: contender or just the best loser in the building."
+    },
+    {
+      "author": {
+        "name": "Klint’s Clipboard",
+        "handle": "Tyrique14",
+        "avatar": "https://sleepercdn.com/uploads/d6fcb1ff54af7a784cd39896b40aff5a.jpg"
+      },
+      "meta": "Season to date",
+      "kicker": "THE RING IS ON THE CLOCK",
+      "headline": "Ninety-one editions deep and Thicks finally has to defend that title with real playoff games instead of regular-season vibes — and the league's second-lightest point total at 1478.16 is not exactly a warm blanket.",
+      "detail": "Klint's Clipboard snuck into the bracket at 8-6, but a 1-ring resume with a 5.5 average finish means the pressure is all on him now, not me."
+    },
+    {
+      "author": {
+        "name": "Peacemakers 🙏",
+        "handle": "briangalvan1",
+        "avatar": "https://sleepercdn.com/avatars/thumbs/b319fdf8b7b5b0359d3c78622ba4d70c"
+      },
+      "meta": "Season to date",
+      "kicker": "PROVE IT OR IT DIDN'T HAPPEN",
+      "headline": "Bubble Guts dragged Peacemakers to the league's best record at 12-2 all regular season, and now the column's two-week parade means nothing if he no-shows in the playoffs.",
+      "detail": "1834.18 points and a 12-2 record are receipts for October, not a guarantee for January — the middle-tier pedigree (4 avg finish, 15-13 career) says this is where it usually goes sideways."
+    },
+    {
+      "author": {
+        "name": "talentedtenthh",
+        "handle": "talentedtenthh",
+        "avatar": "https://sleepercdn.com/avatars/thumbs/f903bdd4f4782520bfea9c88929a138e"
+      },
+      "meta": "Season to date",
+      "kicker": "THE UNTALENTED TENTH, EPILOGUE",
+      "headline": "Chauncey's talentedtenthh closes out the year exactly how the column always said it would — 2-12, a league-worst 1395.08 points, and a career average finish of 12 that has officially never budged across two seasons.",
+      "detail": "4-10 for his career, 0.286 win rate — the Untalented Tenth brand isn't a joke anymore, it's a documented historical pattern."
+    },
+    {
+      "author": {
+        "name": "Sasinci Code 🔒",
+        "handle": "Alxgalvn",
+        "avatar": "https://sleepercdn.com/uploads/0448d8591ff95866d33b2a1257b19f32.jpg"
+      },
+      "meta": "Season to date",
+      "kicker": "THE RING NOBODY CAN FIND",
+      "headline": "Sasinci Code closes 7-7 and Megamind's lone title is turning into fantasy-football folklore — something people swear happened but nobody can produce a witness for.",
+      "detail": "A 13-15 career record and 5.5 average finish on a 'contender' resume means Big Head needs more than milk-man charisma to make that ring feel real again."
+    }
+  ]
+}
