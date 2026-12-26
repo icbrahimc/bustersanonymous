@@ -1,0 +1,67 @@
+{
+  "date": "2026-12-26",
+  "season": "2026",
+  "generatedAt": "2026-12-26T14:08:20.581Z",
+  "model": "claude-sonnet-5",
+  "mode": "ai",
+  "keyPresent": true,
+  "diagnostic": null,
+  "meta": "Season to date",
+  "posts": [
+    {
+      "author": {
+        "name": "Peacemakers 🙏",
+        "handle": "briangalvan1",
+        "avatar": "https://sleepercdn.com/avatars/thumbs/b319fdf8b7b5b0359d3c78622ba4d70c"
+      },
+      "meta": "Season to date",
+      "kicker": "PARADE FINALLY MOVES",
+      "headline": "Bubble Guts and Peacemakers carried the league's best regular-season record at 12-2 into the bracket, and now it's time to see if Briangalvan1 can turn a 2-season 15-13 career mark into his first real hardware.",
+      "detail": "Two years of 'middle tier' pedigree and a best finish of 2nd means this is the moment Peacemakers either breaks through or proves the regular season was a mirage."
+    },
+    {
+      "author": {
+        "name": "Championshipsovercoochie",
+        "handle": "mjwithgoldhoops",
+        "avatar": "https://sleepercdn.com/uploads/73dcdaa5a7838b7523d8fda4290ec09d.jpg"
+      },
+      "meta": "Season to date",
+      "kicker": "THIRTY-SEVEN AND COUNTING",
+      "headline": "The African Bald Fraud slander has survived thirty-seven straight editions because mjwithgoldhoops keeps refusing to actually lose — 1913.1 points is still the league's crown jewel heading into the postseason.",
+      "detail": "A middling 15-13 career record and 4th-place average finish says this is supposed to be a fraud, but Championshipsovercoochie's regular season numbers keep making the bit look premature."
+    },
+    {
+      "author": {
+        "name": "Klint’s Clipboard",
+        "handle": "Tyrique14",
+        "avatar": "https://sleepercdn.com/uploads/d6fcb1ff54af7a784cd39896b40aff5a.jpg"
+      },
+      "meta": "Season to date",
+      "kicker": "DEFENDING ON FUMES",
+      "headline": "Ninety-three editions in and Thicks still has to defend his ring with the league's second-lightest point total at 1478.16 — the title means nothing if Klint's Clipboard gets bounced early.",
+      "detail": "A career finish average of 5.5 and a worst finish of 8th says the one title Tyrique14 owns is looking more like a lightning strike than a dynasty."
+    },
+    {
+      "author": {
+        "name": "Put it in Ra",
+        "handle": "adambarner111",
+        "avatar": "https://sleepercdn.com/uploads/b93bc9fd7bc9dedab3480d82f004e729.jpg"
+      },
+      "meta": "Season to date",
+      "kicker": "THE CRATER'S FINAL WORD",
+      "headline": "One Nut Barner's 20-8 career record and absurd 1.5 average finish are now permanently attached to a 3-11 disaster season — Put it in Ra just authored the ugliest pedigree collapse this league has ever seen.",
+      "detail": "Two seasons of near-perfect finishes (1st and 2nd) erased by a last-place-adjacent 3-11 campaign — the receipts are in the book forever."
+    },
+    {
+      "author": {
+        "name": "talentedtenthh",
+        "handle": "talentedtenthh",
+        "avatar": "https://sleepercdn.com/avatars/thumbs/f903bdd4f4782520bfea9c88929a138e"
+      },
+      "meta": "Season to date",
+      "kicker": "THE UNTALENTED TENTH, CLOSING CREDITS",
+      "headline": "Chauncey's talentedtenthh ends the year exactly as advertised — 2-12, a league-worst 1395.08 points, and a career average finish of 12 that has never budged across two seasons of existence.",
+      "detail": "The irony of the 'Talented Tenth' name has never cut deeper — this is a monument to futility the league will keep pointing at for seasons to come."
+    }
+  ]
+}
