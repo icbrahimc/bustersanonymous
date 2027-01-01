@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "season": "2026",
-  "generatedAt": "2026-12-31T15:15:12.781Z",
+  "generatedAt": "2027-01-01T15:47:37.899Z",
   "model": "claude-sonnet-5",
   "mode": "ai",
   "keyPresent": true,
@@ -15,9 +15,9 @@
         "avatar": "https://sleepercdn.com/uploads/73dcdaa5a7838b7523d8fda4290ec09d.jpg"
       },
       "meta": "Season to date",
-      "kicker": "THE FRAUD TRIAL, ROUND TWO",
-      "headline": "Forty-plus editions of African Bald Fraud slander and mjwithgoldhoops is still just a regular-season darling until Championshipsovercoochie actually closes out a bracket.",
-      "detail": "1913.1 points and an 11-3 record are the league's gaudiest résumé, but with a career tier of 'middle' at 0.536 win pct and a 4th-place average finish, the postseason is where this fraud case gets decided once and for all."
+      "kicker": "THE FRAUD TRIAL, VERDICT DAY",
+      "headline": "Forty-plus editions of African Bald Fraud slander all come down to this bracket — Championshipsovercoochie's 1913.1 points are the league's best number, but mjwithgoldhoops's career average finish of 4 says he's choked the big moment before.",
+      "detail": "11-3, 1913.1 points, best in the league — yet 0 titles in 2 seasons with a 15-13 career record. Postseason or it's fraud, permanently."
     },
     {
       "author": {
@@ -26,9 +26,9 @@
         "avatar": "https://sleepercdn.com/uploads/d6fcb1ff54af7a784cd39896b40aff5a.jpg"
       },
       "meta": "Season to date",
-      "kicker": "THE RING FLATLINES, FOREVER",
-      "headline": "Ninety-eight straight editions later, Thicks closes the book on a title defense that never had a pulse.",
-      "detail": "Klint's Clipboard finished 8-6 with the league's second-lightest point total at 1478.16 — a reigning champ whose career average finish sits at 5.5, proving that one ring doesn't buy you immunity from this column."
+      "kicker": "THE RING, OFFICIALLY BURIED",
+      "headline": "Ninety-nine straight editions and Thicks finally ran out of runway — Klint's Clipboard finishes 8-6 with the second-lightest point total in the league at 1478.16, and that's no way to defend a crown.",
+      "detail": "One title, but a 5.5 career average finish and a 1478.16 scoring output expose a champion who coasted on pedigree while the rest of the league out-scored him by hundreds of points."
     },
     {
       "author": {
@@ -37,20 +37,9 @@
         "avatar": "https://sleepercdn.com/uploads/61c6e7162cf098c1dbae2faf2cb26ab6.jpg"
       },
       "meta": "Season to date",
-      "kicker": "THE QUIET ASSASSIN, NO MORE EXCUSES",
-      "headline": "Shake N Bakers finish the year 10-4 with 1875.3 points, second-best in the league, and triciagloston still hasn't gotten a single headline worth remembering heading into the bracket.",
-      "detail": "A career finish of 5th in her rookie season says 'prove it,' but the numbers already say she belongs in the conversation — the bracket is her chance to finally force this column to admit it."
-    },
-    {
-      "author": {
-        "name": "talentedtenthh",
-        "handle": "talentedtenthh",
-        "avatar": "https://sleepercdn.com/avatars/thumbs/f903bdd4f4782520bfea9c88929a138e"
-      },
-      "meta": "Season to date",
-      "kicker": "THE UNTALENTED TENTH, CLOSING THE CASKET",
-      "headline": "Chauncey's talentedtenthh didn't just finish 2-12 with a league-worst 1395.08 points — he locked in a career average finish of 12 that has never once wavered across this franchise's brief, miserable existence.",
-      "detail": "A 4-10 career record and a 0.286 win percentage aren't a slump, they're an identity — the untalented tenth lives down to the name every single year."
+      "kicker": "THE QUIET ASSASSIN, BRACKET BOUND",
+      "headline": "Shake N Bakers finally get their moment — triciagloston enters the postseason 10-4 with 1875.3 points, second-best in the league, and this column is done pretending she's invisible.",
+      "detail": "A 5th-place average finish in her rookie season undersells a team that's quietly out-scored everyone not named Championshipsovercoochie — time to cash the hype check."
     },
     {
       "author": {
@@ -59,9 +48,20 @@
         "avatar": "https://sleepercdn.com/uploads/b93bc9fd7bc9dedab3480d82f004e729.jpg"
       },
       "meta": "Season to date",
-      "kicker": "THE CRATER, ETERNAL MONUMENT",
-      "headline": "One Nut Barner's absurd 20-8 career record and 1.5 average finish are now permanently bolted to a 3-11 disaster that will be referenced in this column for years.",
-      "detail": "Put it in Ra entered the year as the best pedigree in the league and limped out with a league-bottom campaign — proof that titles mean nothing if you can't back it up when it counts, and right now this is the biggest fall from grace Busters Anonymous has ever seen."
+      "kicker": "THE CRATER, IMMORTALIZED",
+      "headline": "One Nut Barner's 20-8 career record and 1.5 average finish will forever be the cautionary tale of Busters Anonymous after Put it in Ra nosedived to 3-11 this season.",
+      "detail": "Best pedigree in the league, worst follow-through — a 1546.48 point total and three wins is how you turn a dynasty into a punchline in one calendar year."
+    },
+    {
+      "author": {
+        "name": "talentedtenthh",
+        "handle": "talentedtenthh",
+        "avatar": "https://sleepercdn.com/avatars/thumbs/f903bdd4f4782520bfea9c88929a138e"
+      },
+      "meta": "Season to date",
+      "kicker": "THE UNTALENTED TENTH, CASE CLOSED",
+      "headline": "Chauncey's talentedtenthh didn't just finish 2-12 with a league-worst 1395.08 points — his career average finish of 12 is now a permanent, unmovable league record.",
+      "detail": "4-10 for his career, 12th place both seasons — the most consistent thing in this entire league is how reliably untalented the Untalented Tenth turns out to be."
     }
   ]
 }

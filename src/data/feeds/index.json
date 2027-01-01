@@ -1,5 +1,13 @@
 [
   {
+    "date": "2027-01-01",
+    "season": "2026",
+    "status": "post_season",
+    "mode": "ai",
+    "generatedAt": "2027-01-01T15:47:37.899Z",
+    "postCount": 5
+  },
+  {
     "date": "2026-12-31",
     "season": "2026",
     "status": "post_season",
